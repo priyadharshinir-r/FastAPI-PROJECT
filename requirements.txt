@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+SQLAlchemy==1.4.52
+alembic
+passlib[bcrypt]
+python-jose[cryptography]
+pydantic
+python-dotenv
+psycopg2-binary
+pymysql
